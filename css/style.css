@@ -1,0 +1,407 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+/* universal */
+* {
+    margin: 0;
+    padding: 0;
+    /*header, div,ul list*/
+    box-sizing: border-box;
+}
+
+/* common class */
+.container {
+    max-width: 1170px;
+    margin: 0 auto;
+    width: 100%;
+    padding: 0 15px;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+}
+  body,html{
+        overflow-x: hidden;
+    }
+section img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+img {
+    max-width: 100%;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.logo {
+    width: 110px;
+    display: block;
+}
+
+/* navbar */
+.nav-links li a {
+    display: block;
+    /* text-transform: uppercase; */
+    text-transform: capitalize;
+}
+
+.cmn-btn {
+    display: inline-block;
+    padding: 10px 40px;
+    border-radius: 6px;
+    background-color: aqua;
+    color: rgb(63, 63, 4);
+    font-size: 25px;
+    text-transform: capitalize;
+    font-weight: 400;
+    border: 1px solid;
+}
+
+.ban-btn {
+    background-color: #100575;
+    color: #fff;
+}
+
+.cmn-btn:hover {
+    background-color: red;
+}
+
+.cmn-gap {
+    padding: 100px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: auto;
+
+}
+
+.nav-links li {
+    margin: 0 35px 0 0;
+    /* t r b l */
+}
+
+.nav-right {
+    margin-left: auto;
+}
+
+
+
+
+.ban-n-btn {
+    background-color: rgb(102, 203, 55);
+}
+
+h1,
+.heading-1 {
+    font-size: 80px;
+    font-weight: 600;
+    color: #d00000;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    /* headings and p tags line height is alwz 1.1 or1.2 */
+}
+
+h2,
+.heading-2 {
+    font-size: 50px;
+    font-weight: 600;
+    color: #d00000;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    /* headings and p tags line height is alwz 1.1 or1.2 */
+}
+
+p {
+    font-size: 18px;
+    font-weight: 200;
+    color: #0d0d0d;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    /* headings and p tags line height is alwz 1.1 or1.2 */
+}
+
+.cmn-gap {
+    padding: 100px 0;
+}
+
+/* navbar */
+/* banner */
+.banner {
+    background: url(../image/x-banner.jpg);
+    height: 600px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.banner-child {
+    width: 60%;
+}
+
+/* banner */
+/* about */
+.abt-btn {
+    background-color: #0d0d0d;
+    color: yellow;
+}
+
+.about-child {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+
+.left,
+.right {
+    width: 50%;
+    padding: 0 15px;
+    /*        top b      l-r */
+}
+
+.right {
+    display: flex;
+    align-items: center;
+}
+
+/* about */
+/* card */
+.card-child{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.cmn-card {
+    width: calc(33.33% - 15px);
+    border: 1px solid #333;
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 5px 5px 5px red;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    min-height: 500px;
+}
+.image {
+    transition: 0.5s;
+}
+
+.cmn-card:hover .image {
+    opacity: 0;
+    visibility: hidden;
+}
+.text {
+    position: absolute;
+    padding: 20px;
+    z-index: 2;
+}
+
+/* background layer */
+.cmn-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: lightblue;
+    transition: 0.5s;
+    z-index: 1;
+}
+
+.cmn-card:hover::before {
+    left: 0;
+}
+ul li a{
+    color: black !important;
+}
+/* content */
+.cmn-card .image,
+.cmn-card .text {
+    position: relative;
+    z-index: 2;
+}
+
+/* image hide on hover */
+.cmn-card:hover .image img {
+    opacity: 0;
+    transition: 0.5s;
+}
+
+/* card up effect */
+.cmn-card:hover {
+    transform: translateY(-10px);
+    transition: .4s;
+}
+/* card */
+/* footer */
+.footer-child{
+    display: flex;flex-wrap: wrap;
+}
+.footer-links{
+    display: flex;flex-wrap: wrap;
+
+}
+.cmn-footer{
+    width: 25%;
+    padding: 0 15px;
+}
+.footer-head{
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+ul li a{
+    
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 10px;
+   
+}
+.footer{
+    background-color: #0d0d0d;
+    color: #fff;
+    padding: 80px 0;
+}
+.footer p{
+    color: white;
+}
+/* swiper */
+ .swiper {
+      width: 100%;
+      height: 100%;
+    }
+
+    .swiper-slide {
+      text-align: center;
+      font-size: 18px;
+      background: #444;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+/* swiper */
+/* text */
+.img-logo img{
+    height: 65px;
+    width: 65px;
+}
+.c-left img{
+    height: 52px;
+    width: 52px;
+}
+.c-card-lower{
+    display: flex;
+    gap: 20px;
+    background-color: #182F31;
+    max-width: 256px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    border-radius: 6px;
+    padding: 5px;
+}
+.c-card{
+    width: 33.33%;
+    height: 350px;
+    background-color: #121A1D;
+    border-radius: 6px;
+    padding: 15px;
+    position: relative;
+}
+.c-card p{
+    color: white;
+}
+span i{
+    color: goldenrod;
+}
+/* text */
+
+
+
+
+
+
+
+
+
+
+.hamburgur{
+    display: none;
+}
+
+/* media query */
+@media(min-width:320px) and (max-width:575px){
+    .nav-links{
+        display: none;
+    }
+    .hamburgur{
+        display: block;
+    }
+    .cmn-btn{
+        padding: 10px;
+        font-size: 10px;
+    }
+    .logo{
+        width: 80px;
+    }
+    h1{
+        font-size: 30px;
+    }
+    p{
+        font-size: 15px;
+    }
+    .banner{
+        height: 500px;
+        background-size: 100% 100%;
+    }
+    .left,.right{
+        width: 100%;
+    }
+    h2{
+        font-size: 35px;
+    }
+    .cmn-gap{
+        padding: 40px 0;
+    }
+    .cmn-card{
+        width: 100%;
+    }
+    .cmn-footer{
+        width: 100%;
+    }
+  
+}
